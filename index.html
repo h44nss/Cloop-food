@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cloop - Makanan Lezat & Bergizi</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>Cloop</h2>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#products">Produk</a></li>
+          <li><a href="#contact">Kontak</a></li>
+          <li><a href="#order" class="nav-cta">Pesan Sekarang</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">Cloop</h1>
+          <p class="hero-subtitle">
+            Makanan Lezat & Bergizi untuk Keluarga Indonesia
+          </p>
+          <p class="hero-description">
+            Nikmati kelezatan Cloop yang dibuat dengan bahan-bahan premium
+            pilihan. Sempurna untuk sarapan, camilan, atau kapan saja Anda
+            menginginkan cita rasa istimewa.
+          </p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn-primary">Lihat Produk</a>
+            <a href="#order" class="btn-secondary">Pesan Sekarang</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://images.pexels.com/photos/1775043/pexels-photo-1775043.jpeg"
+            alt="Cloop Product"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>Tentang Cloop</h2>
+            <p>
+              Cloop adalah inovasi terbaru dalam dunia makanan sehat yang
+              menggabungkan kelezatan tradisional dengan nutrisi modern. Dibuat
+              dengan resep rahasia turun temurun dan bahan-bahan organik
+              pilihan.
+            </p>
+            <div class="features">
+              <div class="feature-item">
+                <div class="feature-icon">🌱</div>
+                <h4>100% Organik</h4>
+                <p>Dibuat dari bahan-bahan organik berkualitas tinggi</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">❤️</div>
+                <h4>Sehat & Bergizi</h4>
+                <p>Kaya akan vitamin dan mineral yang dibutuhkan tubuh</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">😋</div>
+                <h4>Rasa Lezat</h4>
+                <p>Cita rasa yang menggugah selera dan memanjakan lidah</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg"
+              alt="About Cloop"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+      <div class="container">
+        <h2 class="section-title">Varian Produk Cloop</h2>
+        <div class="products-grid">
+          <div class="product-card" data-product="original">
+            <div class="product-image">
+              <img
+                src="https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg"
+                alt="Cloop Original"
+              />
+              <div class="product-badge">Best Seller</div>
+            </div>
+            <div class="product-info">
+              <h3>Cloop Original</h3>
+              <p>
+                Varian klasik dengan rasa original yang telah terbukti disukai
+                keluarga Indonesia
+              </p>
+              <div class="product-price">Rp 25.000</div>
+              <button
+                class="btn-product"
+                onclick="showProductDetail('original')"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product="spicy">
+            <div class="product-image">
+              <img
+                src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg"
+                alt="Cloop Spicy"
+              />
+              <div class="product-badge new">New</div>
+            </div>
+            <div class="product-info">
+              <h3>Cloop Spicy</h3>
+              <p>
+                Untuk Anda yang menyukai sensasi pedas dengan campuran rempah
+                pilihan
+              </p>
+              <div class="product-price">Rp 28.000</div>
+              <button class="btn-product" onclick="showProductDetail('spicy')">
+                Lihat Detail
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product="sweet">
+            <div class="product-image">
+              <img
+                src="https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg"
+                alt="Cloop Sweet"
+              />
+              <div class="product-badge">Limited</div>
+            </div>
+            <div class="product-info">
+              <h3>Cloop Sweet</h3>
+              <p>
+                Varian manis yang sempurna untuk camilan sore atau dessert
+                keluarga
+              </p>
+              <div class="product-price">Rp 30.000</div>
+              <button class="btn-product" onclick="showProductDetail('sweet')">
+                Lihat Detail
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <h2 class="section-title">Apa Kata Mereka</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>
+                "Cloop Original benar-benar lezat! Anak-anak saya sangat
+                menyukainya dan saya senang karena bergizi."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4>Ibu Sarah</h4>
+                <p>Jakarta</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>
+                "Sebagai pecinta makanan pedas, Cloop Spicy adalah pilihan
+                terbaik. Pedasnya pas dan rasanya autentik!"
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4>Budi Santoso</h4>
+                <p>Bandung</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>
+                "Cloop Sweet jadi camilan favorit keluarga. Manisnya natural dan
+                tidak bikin enek."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4>Siti Nurhaliza</h4>
+                <p>Surabaya</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order">
+      <div class="container">
+        <h2 class="section-title">Pesan Cloop Sekarang</h2>
+        <div class="order-container">
+          <div class="order-info">
+            <h3>Cara Pemesanan</h3>
+            <div class="order-steps">
+              <div class="step">
+                <div class="step-number">1</div>
+                <p>Pilih varian Cloop favorit Anda</p>
+              </div>
+              <div class="step">
+                <div class="step-number">2</div>
+                <p>Isi form pemesanan dengan lengkap</p>
+              </div>
+              <div class="step">
+                <div class="step-number">3</div>
+                <p>Konfirmasi pesanan via WhatsApp</p>
+              </div>
+              <div class="step">
+                <div class="step-number">4</div>
+                <p>Pembayaran dan pengiriman</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="order-form" id="orderForm">
+            <h3>Form Pemesanan</h3>
+            <div class="form-group">
+              <label for="productSelect">Pilih Produk:</label>
+              <select id="productSelect" required>
+                <option value="">-- Pilih Varian --</option>
+                <option value="original" data-price="25000">
+                  Cloop Original - Rp 25.000
+                </option>
+                <option value="spicy" data-price="28000">
+                  Cloop Spicy - Rp 28.000
+                </option>
+                <option value="sweet" data-price="30000">
+                  Cloop Sweet - Rp 30.000
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="quantity">Jumlah:</label>
+              <input type="number" id="quantity" min="1" value="1" required />
+            </div>
+
+            <div class="form-group">
+              <label for="customerName">Nama Lengkap:</label>
+              <input type="text" id="customerName" required />
+            </div>
+
+            <div class="form-group">
+              <label for="customerPhone">Nomor WhatsApp:</label>
+              <input
+                type="tel"
+                id="customerPhone"
+                placeholder="08xxxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="customerAddress">Alamat Lengkap:</label>
+              <textarea id="customerAddress" rows="3" required></textarea>
+            </div>
+
+            <div class="order-summary">
+              <div class="summary-item">
+                <span>Subtotal:</span>
+                <span id="subtotal">Rp 0</span>
+              </div>
+              <div class="summary-item">
+                <span>Ongkir:</span>
+                <span id="shipping">Rp 10.000</span>
+              </div>
+              <div class="summary-item total">
+                <span>Total:</span>
+                <span id="total">Rp 0</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-order">Pesan via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <h4>📱 WhatsApp</h4>
+              <p>+62 812-3456-7890</p>
+            </div>
+            <div class="contact-item">
+              <h4>📧 Email</h4>
+              <p>info@cloop.id</p>
+            </div>
+            <div class="contact-item">
+              <h4>📍 Alamat</h4>
+              <p>Jl. Raya Makanan No. 123<br />Jakarta Selatan, 12345</p>
+            </div>
+            <div class="contact-item">
+              <h4>🕒 Jam Operasional</h4>
+              <p>Senin - Jumat: 08:00 - 17:00<br />Sabtu: 09:00 - 15:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Cloop</h3>
+            <p>Makanan lezat dan bergizi untuk keluarga Indonesia tercinta.</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">Tentang</a></li>
+              <li><a href="#products">Produk</a></li>
+              <li><a href="#contact">Kontak</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="social-link">Instagram</a>
+              <a href="#" class="social-link">Facebook</a>
+              <a href="#" class="social-link">Twitter</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Cloop. Semua hak cipta dilindungi.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div class="modal-body">
+          <div class="modal-image">
+            <img id="modalImage" src="" alt="" />
+          </div>
+          <div class="modal-info">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+            <div class="modal-details">
+              <h4>Detail Produk:</h4>
+              <ul id="modalFeatures"></ul>
+            </div>
+            <div class="modal-nutrition">
+              <h4>Informasi Nilai Gizi:</h4>
+              <div id="modalNutrition"></div>
+            </div>
+            <div class="modal-price" id="modalPrice"></div>
+            <button class="btn-primary" onclick="scrollToOrder()">
+              Pesan Sekarang
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
